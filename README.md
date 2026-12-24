@@ -7,7 +7,7 @@ Companion code for the article *I Built an AI Software Factory You Can Unplug*.
 **Quick start**
 
 ```bash
-git clone https://github.com/DavidROliverBA/durable-factory && cd durable-factory
+git clone https://github.com/DavidROliverUK/durable-factory && cd durable-factory
 bun run setup     # once: fetches durable-pi beside this folder and patches it
 bun start         # free practice mode, no API key → http://localhost:4791/factory
 bun run live      # real Claude agents (needs an Anthropic API key, see USAGE.md)
@@ -34,7 +34,7 @@ browser ──► bun server.ts (:4791) ──supervises──► node dpi-backe
 You need [Bun](https://bun.sh), Node.js 22+ with npm (the backend ships `package-lock.json`), and git.
 
 ```bash
-git clone https://github.com/DavidROliverBA/durable-factory && cd durable-factory
+git clone https://github.com/DavidROliverUK/durable-factory && cd durable-factory
 bun run setup     # clones disler/durable-pi beside this folder, pins it, applies patches/durable-pi-factory.patch, installs deps
 bun start         # → http://localhost:4791  (free practice mode, no key)
 ```
